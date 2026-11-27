@@ -9,14 +9,12 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_localizations:
-    sdk: flutter
-  get: any
-  hive: any
-  hive_flutter: any
-  path_provider: any
-  intl: any
-  cupertino_icons: any
+  get: ^4.7.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.4
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.8
 
 dev_dependencies:
   flutter_test:

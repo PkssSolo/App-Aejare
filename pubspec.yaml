@@ -1,0 +1,27 @@
+name: ejari
+description: "إيجاري (Ejari) - Offline property, contract and rent management for landlords."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.19.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  get: any
+  hive: any
+  hive_flutter: any
+  path_provider: any
+  intl: any
+  cupertino_icons: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+
+flutter:
+  uses-material-design: true
